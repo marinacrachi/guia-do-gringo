@@ -1,0 +1,13 @@
+/* AppLayout.module.css: base = celular */
+.page {
+  padding: 1rem 1rem 5rem; /* espaço pra nav fixa embaixo */
+}
+.nav {
+  position: fixed;
+  inset: auto 0 0 0;
+  background-color: white;
+}
+
+@media (min-width: 40rem) {
+  /* tela maior: nav sai do rodapé, conteúdo com max-width */
+}

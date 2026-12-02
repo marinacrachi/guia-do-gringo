@@ -1,0 +1,18 @@
+.linkList {
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+  margin: 0;
+  padding: 0 0.5rem;
+  border-top: solid 1px black;
+}
+
+.linkItem {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
+
+.activeLinkItem {
+  background-color: #f5e499;
+}

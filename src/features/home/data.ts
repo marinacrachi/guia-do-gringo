@@ -1,7 +1,8 @@
 import type { Section } from "../../types";
 
 export const SECTIONS: Section[] = [
-  { id: "essential-phrases", title: "Essential Phrases" },
+  { id: "phrases", title: "Essential Phrases" },
   { id: "culture", title: "Culture" },
-  { id: "transit", title: "Transit" },
+  { id: "directions", title: "Directions" },
+  { id: "chat", title: "Chat" },
 ];

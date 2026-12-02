@@ -9,7 +9,11 @@ export const Footer = () => {
   );
 
   return (
-    <footer>
+    <footer
+      style={{
+        padding: "1rem 1rem 5rem",
+      }}
+    >
       {daysRemaining > 0 ? (
         <p>
           {daysRemaining} {daysRemaining > 1 ? "days" : "day"} to the trip!

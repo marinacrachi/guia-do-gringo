@@ -1,0 +1,16 @@
+/* base = celular: 1 coluna */
+.cardList {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+}
+
+/* tela maior: 2 colunas */
+@media (min-width: 40rem) {
+  .cardList {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

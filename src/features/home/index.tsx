@@ -1,24 +1,16 @@
 import { Card } from "../../components/Card";
-import { SECTIONS } from "./data";
+import { routes } from "../../routes";
+import styles from "./Home.module.css";
 
 export const Home = () => {
   return (
-    <main>
+    <>
       <h1>Hello, Nick! 🇧🇷</h1>
-      <ul
-        role="list"
-        style={{
-          display: "flex",
-          gap: "10px",
-          listStyle: "none",
-          margin: 0,
-          padding: 0,
-        }}
-      >
-        {SECTIONS.map(({ id, title }) => (
-          <Card key={id} title={title} />
+      <ul role="list" className={styles.cardList}>
+        {routes.map(({ path, title }) => (
+          <Card key={path} to={`/${path}`} title={title} />
         ))}
       </ul>
-    </main>
+    </>
   );
 };

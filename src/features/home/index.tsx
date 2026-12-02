@@ -3,7 +3,7 @@ import { SECTIONS } from "./data";
 
 export const Home = () => {
   return (
-    <main>
+    <>
       <h1>Hello, Nick! 🇧🇷</h1>
       <ul
         role="list"
@@ -16,9 +16,9 @@ export const Home = () => {
         }}
       >
         {SECTIONS.map(({ id, title }) => (
-          <Card key={id} title={title} />
+          <Card key={id} to={`/${id}`} title={title} />
         ))}
       </ul>
-    </main>
+    </>
   );
 };

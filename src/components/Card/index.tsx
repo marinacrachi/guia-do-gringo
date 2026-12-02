@@ -1,6 +1,7 @@
+import { Link } from "react-router";
 import type { CardProps } from "./types";
 
-export const Card = ({ title }: CardProps) => {
+export const Card = ({ to, title }: CardProps) => {
   return (
     <li
       style={{
@@ -9,7 +10,13 @@ export const Card = ({ title }: CardProps) => {
         padding: "10px",
       }}
     >
-      <h2>{title}</h2>
+      {to ? (
+        <Link to={to}>
+          <h2>{title}</h2>
+        </Link>
+      ) : (
+        <h2>{title}</h2>
+      )}
     </li>
   );
 };

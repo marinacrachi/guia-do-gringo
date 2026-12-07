@@ -11,3 +11,5 @@ export type Phrase = {
   replies?: PhraseTranslation[];
   situation: Situation;
 };
+
+export type PhraseFilters = { query: string; situation: Situation | null };

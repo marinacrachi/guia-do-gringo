@@ -1,0 +1,31 @@
+.tipList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* the whole title row is the tap target to open/close the category */
+.summary {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  cursor: pointer;
+}
+
+/* keep the arrow from <summary> (removed by display: flex in some browsers) */
+.summary::before {
+  content: "▸";
+}
+
+details[open] > .summary::before {
+  content: "▾";
+}
+
+.summary::-webkit-details-marker {
+  display: none;
+}
+
+.categoryTitle {
+  margin: 0;
+}

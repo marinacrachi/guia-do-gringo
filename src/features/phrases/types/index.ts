@@ -1,14 +1,9 @@
-import type { Situation } from "../../../types";
-
-export type PhraseTranslation = {
-  pt: string;
-  en: string;
-};
+import type { Situation, Translation } from "../../../types";
 
 export type Phrase = {
   id: string;
-  sentence: PhraseTranslation;
-  replies?: PhraseTranslation[];
+  sentence: Translation;
+  replies?: Translation[];
   situation: Situation;
 };
 

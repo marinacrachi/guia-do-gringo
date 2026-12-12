@@ -11,3 +11,8 @@ export const situationLabels: Record<Situation, string> = {
   greetings: "Greetings",
   general: "General",
 };
+
+export type Translation = {
+  pt: string;
+  en: string;
+};

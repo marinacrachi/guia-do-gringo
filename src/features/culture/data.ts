@@ -92,7 +92,7 @@ export const cultureTips = [
     category: "family",
     situation: "greetings",
     title: "Ask questions",
-    tip: "Even with the language barrier, asking questions and showing genuine interest helps break the ice. People will love that you're trying.",
+    tip: "Even with the language barrier, asking questions and showing genuine interest helps break the ice. People will love that you're trying to speak Portuguese.",
     vocabulary: [
       { pt: "Que legal!", en: "That's cool!" },
       { pt: "Como assim?", en: "What do you mean?" },

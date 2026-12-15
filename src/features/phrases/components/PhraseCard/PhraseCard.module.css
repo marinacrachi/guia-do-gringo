@@ -49,3 +49,11 @@
 .repliesList .en {
   font-size: 0.875rem;
 }
+
+/* PT text + listen button on the same line */
+.ptRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}

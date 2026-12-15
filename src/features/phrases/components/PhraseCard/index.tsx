@@ -1,3 +1,4 @@
+import { SpeakButton } from "../../../../components/SpeakButton";
 import type { Phrase } from "../../types";
 import styles from "./PhraseCard.module.css";
 
@@ -5,9 +6,12 @@ type PhraseCardProps = { phrase: Phrase };
 
 export const PhraseCard = ({ phrase }: PhraseCardProps) => (
   <article className={styles.card}>
-    <p lang="pt-BR" className={styles.pt}>
-      {phrase.sentence.pt}
-    </p>
+    <div className={styles.ptRow}>
+      <p lang="pt-BR" className={styles.pt}>
+        {phrase.sentence.pt}
+      </p>
+      <SpeakButton text={phrase.sentence.pt} />
+    </div>
     <p className={styles.en}>{phrase.sentence.en}</p>
     {phrase.replies?.length ? (
       <details className={styles.answers}>
@@ -15,9 +19,12 @@ export const PhraseCard = ({ phrase }: PhraseCardProps) => (
         <ul className={styles.repliesList}>
           {phrase.replies.map((reply) => (
             <li key={reply.pt} className={styles.replyItem}>
-              <p lang="pt-BR" className={styles.pt}>
-                {reply.pt}
-              </p>
+              <div className={styles.ptRow}>
+                <p lang="pt-BR" className={styles.pt}>
+                  {reply.pt}
+                </p>
+                <SpeakButton text={reply.pt} />
+              </div>
 
               <p className={styles.en}>{reply.en}</p>
             </li>

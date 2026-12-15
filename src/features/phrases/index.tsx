@@ -1,12 +1,15 @@
 import { useState } from "react";
 import { PhraseCard } from "./components/PhraseCard";
-import { phrases } from "./data";
+import { phrases as allPhrases } from "./data";
 import { filterPhrases } from "./filterPhrases";
 import styles from "./Phrases.module.css";
 import { useSearchParams } from "react-router";
 import { isSituation, situationLabels } from "../../types";
+import type { Phrase } from "./types";
 
-export const Phrases = () => {
+type PhrasesProps = { phrases?: readonly Phrase[] };
+
+export const Phrases = ({ phrases = allPhrases }: PhrasesProps) => {
   const [query, setQuery] = useState("");
   const [searchParams, setSearchParams] = useSearchParams();
   const rawParam = searchParams.get("situation");

@@ -8,6 +8,5 @@ export default defineConfig({
     environment: "jsdom",
     setupFiles: ["./src/test/setup.ts"],
     env: { TZ: "America/Vancouver" }, // same timezone on any machine/CI
-    unstubGlobals: true, // undo vi.stubGlobal after each test
   },
 });

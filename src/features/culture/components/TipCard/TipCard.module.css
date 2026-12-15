@@ -48,11 +48,3 @@
 .en {
   color: #6e6e6e;
 }
-
-/* word + listen button on the same line */
-.vocabularyItem {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
-}

@@ -2,6 +2,7 @@ import { tipCategoryLabels, type CultureTip, type TipCategory } from "./types";
 
 export const tipCategoryOrder = [
   "safety",
+  "money",
   "culture",
   "food",
   "family",

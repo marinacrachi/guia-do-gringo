@@ -1,50 +1,24 @@
 import { describe, it, expect } from "vitest";
 import { filterPhrases } from "./filterPhrases";
-import type { Phrase } from "./types";
-
-const fixture = [
-  {
-    id: "a",
-    sentence: { pt: "Você fala inglês?", en: "Do you speak English?" },
-    situation: "general",
-  },
-  {
-    id: "b",
-    sentence: { pt: "Onde fica o banheiro?", en: "Where is the bathroom?" },
-    situation: "directions",
-  },
-  {
-    id: "c",
-    sentence: { pt: "A conta, por favor", en: "Can I have the bill, please?" },
-    situation: "restaurant",
-  },
-  {
-    id: "d",
-    sentence: { pt: "Você viu minha esposa?", en: "Have you seen my wife?" },
-    situation: "general",
-  },
-] satisfies Phrase[];
-
-// busca sem acento acha frase com acento ('voce');
-// busca em inglês e em maiúscula ('BILL');
-// filtro por situação sozinho;
-// situação e query juntas (as duas têm que bater);
-// nada bate → [] (use toEqual([]), não toBe: toBe compara referência).
+import { phrasesFixture } from "./fixture";
 
 describe("filterPhrases", () => {
   it("empty query and situation returns every record", () => {
-    expect(filterPhrases(fixture, { query: "", situation: null })).toEqual(
-      fixture,
-    );
+    expect(
+      filterPhrases(phrasesFixture, { query: "", situation: null }),
+    ).toEqual(phrasesFixture);
   });
 
   it("search a phrase without accent and returns results with them", () => {
-    const result = filterPhrases(fixture, { query: "voce", situation: null });
+    const result = filterPhrases(phrasesFixture, {
+      query: "voce",
+      situation: null,
+    });
     expect(result.map((p) => p.id)).toEqual(["a", "d"]);
   });
 
   it("search for a situation and return only results that match that situation", () => {
-    const result = filterPhrases(fixture, {
+    const result = filterPhrases(phrasesFixture, {
       query: "",
       situation: "restaurant",
     });
@@ -52,7 +26,7 @@ describe("filterPhrases", () => {
   });
 
   it("search for a situation and query and return only results that match that situation", () => {
-    const result = filterPhrases(fixture, {
+    const result = filterPhrases(phrasesFixture, {
       query: "ESPOSA",
       situation: "general",
     });
@@ -60,7 +34,7 @@ describe("filterPhrases", () => {
   });
 
   it("search for the text in english", () => {
-    const result = filterPhrases(fixture, {
+    const result = filterPhrases(phrasesFixture, {
       query: "wife",
       situation: null,
     });
@@ -68,7 +42,7 @@ describe("filterPhrases", () => {
   });
 
   it("search for a situation and query with no matches and return zero results", () => {
-    const result = filterPhrases(fixture, {
+    const result = filterPhrases(phrasesFixture, {
       query: "ingles",
       situation: "restaurant",
     });

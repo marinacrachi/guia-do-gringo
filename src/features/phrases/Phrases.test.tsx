@@ -3,13 +3,13 @@ import userEvent from "@testing-library/user-event";
 import { it, expect } from "vitest";
 import { MemoryRouter, Routes, Route } from "react-router";
 import { Phrases } from ".";
-import { phrases } from "./data";
+import { phrasesFixture } from "./fixture";
 
 const renderAt = (url: string) =>
   render(
     <MemoryRouter initialEntries={[url]}>
       <Routes>
-        <Route path="/phrases" element={<Phrases />} />
+        <Route path="/phrases" element={<Phrases phrases={phrasesFixture} />} />
       </Routes>
     </MemoryRouter>,
   );
@@ -43,7 +43,7 @@ it("ignora situação inválida na URL e mostra todas", () => {
     "true",
   );
   expect(screen.getByRole("status")).toHaveTextContent(
-    `${phrases.length} phrases found`,
+    `${phrasesFixture.length} phrases found`,
   );
 });
 
@@ -63,6 +63,6 @@ it("estado vazio: Clear filters limpa a busca e o filtro", async () => {
     "true",
   );
   expect(screen.getByRole("status")).toHaveTextContent(
-    `${phrases.length} phrases found`,
+    `${phrasesFixture.length} phrases found`,
   );
 });

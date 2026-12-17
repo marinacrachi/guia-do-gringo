@@ -82,6 +82,35 @@ export const phrases = [
     situation: "restaurant",
   },
   {
+    id: "no-ice",
+    sentence: {
+      pt: "Sem gelo, por favor",
+      en: "No ice, please",
+    },
+    replies: [
+      { pt: "Pode deixar!", en: "Sure thing!" },
+      { pt: "Com limão?", en: "With lime?" },
+      { pt: "Quer um copo?", en: "Do you want a glass?" },
+    ],
+    situation: "restaurant",
+  },
+  {
+    id: "still-water",
+    sentence: {
+      pt: "Uma água sem gás, por favor",
+      en: "A still water, please",
+    },
+    replies: [
+      {
+        pt: "Natural ou gelada?",
+        en: "Room temperature or cold?",
+      },
+      { pt: "Pequena ou grande?", en: "Small or large?" },
+      { pt: "Só temos com gás", en: "We only have sparkling" },
+    ],
+    situation: "restaurant",
+  },
+  {
     id: "meeting-someone",
     sentence: {
       pt: "Oi, tudo bem? Nick, prazer!",

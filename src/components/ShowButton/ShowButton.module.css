@@ -1,0 +1,58 @@
+.dialog {
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  border: 0;
+  padding: 1.5rem;
+  box-sizing: border-box;
+}
+
+.dialog[open] {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.pt {
+  font-size: clamp(2.5rem, 12vw, 5rem);
+  line-height: 1.15;
+  font-weight: 700;
+  margin: 0;
+}
+
+.en {
+  font-size: clamp(1.125rem, 5vw, 1.75rem);
+  line-height: 1.3;
+  font-weight: 400;
+  color: #6e6e6e;
+  margin: 0;
+}
+
+.showButton {
+  align-self: flex-start;
+  min-height: 2rem;
+  padding: 0 0.75rem;
+  font: inherit;
+  font-size: 0.875rem;
+  background-color: #f5e499;
+  border: solid 1px black;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.closeButton {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  font: inherit;
+  font-size: 1.25rem;
+  background-color: white;
+  border: solid 1px black;
+  border-radius: 999px;
+  cursor: pointer;
+}

@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { normalizeText } from "./text";
+import { normalizeText, splitVariableText } from "./text";
 
 describe("normalize NFD", () => {
   it("remove o acento", () => {
@@ -17,5 +17,20 @@ describe("normalizeText", () => {
   });
 });
 
+describe("splitVariableText", () => {
+  it("marks each part in brackets as varying, even side by side", () => {
+    expect(splitVariableText("Vira na [segunda] [direita]")).toEqual([
+      { text: "Vira na ", varies: false },
+      { text: "segunda", varies: true },
+      { text: " ", varies: false },
+      { text: "direita", varies: true },
+      { text: "", varies: false },
+    ]);
+  });
 
-
+  it("returns the whole text as one fixed part when there are no brackets", () => {
+    expect(splitVariableText("Não sei, desculpa")).toEqual([
+      { text: "Não sei, desculpa", varies: false },
+    ]);
+  });
+});

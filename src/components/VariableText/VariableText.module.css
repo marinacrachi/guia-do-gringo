@@ -1,0 +1,6 @@
+/* the part of the sentence that changes (left/right, the landmark...) */
+.variable {
+  font-weight: 700;
+  font-style: italic;
+  color: #0a5c8a;
+}

@@ -1,0 +1,116 @@
+.label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 700;
+}
+
+.hint {
+  margin: 0 0 0.5rem;
+  font-size: 0.875rem;
+  color: #6e6e6e;
+}
+
+.field {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  font: inherit;
+  font-size: 1rem;
+  border: solid 1px black;
+  border-radius: 10px;
+  resize: vertical;
+}
+
+/* the area that switches between the empty state and the question */
+.request {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 1rem 0 1.5rem;
+  padding: 0.75rem;
+  background-color: #fbf6dc;
+  border-radius: 10px;
+}
+
+.question {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.translation {
+  margin: 0;
+  color: #6e6e6e;
+}
+
+.empty {
+  margin: 0;
+  color: #6e6e6e;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.reply {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-bottom: 0.75rem;
+  padding: 0.5rem;
+  border: solid 1px black;
+  border-radius: 10px;
+}
+
+.pt {
+  margin: 0;
+  font-weight: 700;
+}
+
+.en {
+  margin: 0;
+  color: #6e6e6e;
+}
+
+/* same collapsible pattern as the Culture page */
+.summary {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  cursor: pointer;
+}
+
+.summary::before {
+  content: "▸";
+}
+
+details[open] > .summary::before {
+  content: "▾";
+}
+
+.summary::-webkit-details-marker {
+  display: none;
+}
+
+.groupTitle {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.wordList {
+  list-style: none;
+  margin: 0 0 0.75rem;
+  padding: 0 0 0 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.moreLink {
+  display: inline-block;
+  margin-top: 1rem;
+  min-height: 2.75rem;
+}

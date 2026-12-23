@@ -1,6 +1,13 @@
 import type { Situation, Translation } from "../../../types";
 
-export type TipCategory = "culture" | "safety" | "food" | "family" | "money";
+export type TipCategory =
+  | "culture"
+  | "safety"
+  | "food"
+  | "family"
+  | "money"
+  | "transport"
+  | "lodging";
 
 export const tipCategoryLabels: Record<TipCategory, string> = {
   culture: "Culture",
@@ -8,6 +15,8 @@ export const tipCategoryLabels: Record<TipCategory, string> = {
   food: "Food",
   family: "Family",
   money: "Money",
+  transport: "Getting around",
+  lodging: "Hotel & Airbnb",
 };
 
 export type CultureTip = {

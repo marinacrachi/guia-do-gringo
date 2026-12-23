@@ -7,7 +7,7 @@ export const cultureTips = [
     category: "culture",
     situation: "greetings",
     title: "Greeting people",
-    tip: "In casual settings, people often greet with a kiss on the cheek. Women do it with each other and with men. Between two men, a handshake or a hug is the norm. To say hi, \"Oi\" and \"Olá\" work anywhere, and you can also go with the greeting for the time of day.",
+    tip: 'In casual settings, people often greet with a kiss on the cheek. Women do it with each other and with men. Between two men, a handshake or a hug is the norm. To say hi, "Oi" and "Olá" work anywhere, and you can also go with the greeting for the time of day.',
     vocabulary: [
       { pt: "Oi / Olá", en: "Hi / Hello" },
       { pt: "Bom dia", en: "Good morning" },
@@ -32,7 +32,7 @@ export const cultureTips = [
     category: "culture",
     situation: "greetings",
     title: "Goodbyes take a while",
-    tip: "Leaving takes time: several byes, hugs and invitations to meet again. Start saying goodbye a bit before you actually need to go. If you're leaving at night, \"Boa noite\" works as a goodbye too.",
+    tip: 'Leaving takes time: several byes, hugs and invitations to meet again. Start saying goodbye a bit before you actually need to go. If you\'re leaving at night, "Boa noite" works as a goodbye too.',
     vocabulary: [
       { pt: "Tchau", en: "Bye" },
       { pt: "Até mais", en: "See you later" },
@@ -196,6 +196,128 @@ export const cultureTips = [
     vocabulary: [
       { pt: "Posso entrar de sapato?", en: "Can I keep my shoes on?" },
       { pt: "Chinelo", en: "Flip-flops" },
+    ],
+  },
+  // Safety
+  {
+    id: "risky-areas",
+    category: "safety",
+    situation: "directions",
+    title: "Some areas are fine by day, not at night",
+    tip: "Downtown areas, like the Centro of São Paulo (around Sé, República and Luz), are busy and OK during the day but get empty and risky at night. Anywhere, avoid empty streets after dark, don't walk on the beach at night, and don't follow a GPS shortcut through an area you don't know: if a street looks empty, turn back. When in doubt, ask a local or take an Uber. If someone tries to rob you, don't react: hand it over.",
+    vocabulary: [
+      { pt: "É seguro andar por aqui?", en: "Is it safe to walk around here?" },
+      { pt: "Rua deserta", en: "Empty street" },
+      { pt: "Perigoso", en: "Dangerous" },
+      { pt: "Assalto", en: "Robbery" },
+    ],
+  },
+  {
+    id: "bus-safety",
+    category: "safety",
+    situation: "transport",
+    title: "Crowded buses and metro: bag in front",
+    tip: "Crowded buses and metro cars are where pickpockets work. Keep your backpack on your front and your phone away, especially near the doors, where someone can grab it and jump off. At night, prefer the metro or an Uber over the bus.",
+    vocabulary: [
+      { pt: "Ônibus lotado", en: "Packed bus" },
+      { pt: "Batedor de carteira", en: "Pickpocket" },
+      { pt: "Porta", en: "Door" },
+    ],
+  },
+  {
+    id: "uber-check",
+    category: "safety",
+    situation: "transport",
+    title: "Check the plate before getting in",
+    tip: 'Before getting into an Uber, check that the plate and the car model match the app. Ask "É pra quem?" and let the driver say your name, instead of saying it first. At night, wait inside and only go out when the car arrives.',
+    vocabulary: [
+      { pt: "Placa", en: "License plate" },
+      { pt: "Motorista", en: "Driver" },
+      { pt: "Corrida", en: "Ride" },
+    ],
+  },
+
+  // Money
+  {
+    id: "tipping",
+    category: "money",
+    situation: "restaurant",
+    title: "The tip is already on the bill",
+    tip: "Restaurants and bars usually add a 10% service charge (serviço) to the bill. That's the tip, and it's optional: you can ask to take it off if the service was bad. You don't need to tip on top of it. Tipping Uber drivers, taxis or hotel staff isn't expected.",
+    vocabulary: [
+      { pt: "Serviço / taxa de serviço", en: "Service charge (the tip)" },
+      { pt: "Gorjeta", en: "Tip" },
+      {
+        pt: "Pode tirar o serviço?",
+        en: "Can you take off the service charge?",
+      },
+    ],
+  },
+  {
+    id: "getting-cash",
+    category: "money",
+    situation: "general",
+    title: "Getting and keeping cash",
+    tip: "If you need cash, use ATMs inside banks, malls or the airport, during the day. Avoid ATMs on the street, especially at night. Carry only a little cash and one card, and leave the rest, plus a backup card, in the hotel safe.",
+    vocabulary: [
+      { pt: "Caixa eletrônico", en: "ATM" },
+      { pt: "Dinheiro", en: "Cash" },
+      { pt: "Troco", en: "Change" },
+    ],
+  },
+
+  // Getting around
+  {
+    id: "stop-the-bus",
+    category: "transport",
+    situation: "transport",
+    title: "Wave to stop the bus",
+    tip: "Buses only stop if someone waves them down (dar sinal), so raise your arm when yours is coming. Get on at the front. Inside, press the button or pull the cord before your stop, and get off through the middle or back door.",
+    vocabulary: [
+      { pt: "Ponto de ônibus", en: "Bus stop" },
+      { pt: "Dar sinal", en: "To wave the bus down" },
+      { pt: "Catraca", en: "Turnstile" },
+      { pt: "Descer", en: "To get off" },
+    ],
+  },
+  {
+    id: "paying-transit",
+    category: "transport",
+    situation: "transport",
+    title: "Paying for the metro and the bus",
+    tip: "In São Paulo, every turnstile on metro Lines 1, 2, 3 and 15 takes tap-to-pay with a Visa, Mastercard or Elo card or phone. City buses mostly still use the Bilhete Único transit card. In other cities, check before you go: an Uber is often easier.",
+    vocabulary: [
+      { pt: "Bilhete Único", en: "São Paulo transit card" },
+      { pt: "Pode aproximar", en: "You can tap (your card or phone)" },
+      { pt: "Baldeação", en: "Transfer (between lines)" },
+    ],
+  },
+
+  // Hotel & Airbnb
+  {
+    id: "hotel-check-in",
+    category: "lodging",
+    situation: "hotel",
+    title: "Check-in asks for your passport",
+    tip: "Hotels and pousadas fill in a guest record (Ficha Nacional de Registro de Hóspedes) for everyone. Many send a link or QR code to fill it in online before you arrive: without a CPF (the Brazilian tax number), use your passport number. Show your passport at the front desk, then put it back in the safe.",
+    vocabulary: [
+      { pt: "Reserva", en: "Reservation" },
+      { pt: "Recepção", en: "Front desk" },
+      { pt: "Ficha", en: "Form" },
+      { pt: "Café da manhã incluso", en: "Breakfast included" },
+    ],
+  },
+  {
+    id: "airbnb-doorman",
+    category: "lodging",
+    situation: "hotel",
+    title: "Airbnb: the doorman needs your name",
+    tip: "Most apartment buildings have a doorman (porteiro) at the gate. The host usually has to give them your names in advance, and the porteiro may ask for an ID. Before arriving, ask the host how you get in and where the key is: with the porteiro, in a lockbox or a door code.",
+    vocabulary: [
+      { pt: "Porteiro", en: "Doorman" },
+      { pt: "Portaria", en: "Building entrance / front desk" },
+      { pt: "Interfone", en: "Intercom" },
+      { pt: "Chave", en: "Key" },
     ],
   },
 ] as const satisfies readonly CultureTip[];

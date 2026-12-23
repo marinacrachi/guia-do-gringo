@@ -1,4 +1,3 @@
-import { ShowButton } from "../../../../components/ShowButton";
 import type { Phrase } from "../../types";
 import styles from "./PhraseCard.module.css";
 
@@ -9,7 +8,6 @@ export const PhraseCard = ({ phrase }: PhraseCardProps) => (
     <p lang="pt-BR" className={styles.pt}>
       {phrase.sentence.pt}
     </p>
-    <ShowButton text={phrase.sentence.pt} translation={phrase.sentence.en} />
     <p className={styles.en}>{phrase.sentence.en}</p>
     {phrase.replies?.length ? (
       <details className={styles.answers}>

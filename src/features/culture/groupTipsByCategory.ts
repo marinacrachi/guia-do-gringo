@@ -6,6 +6,8 @@ export const tipCategoryOrder = [
   "culture",
   "food",
   "family",
+  "transport",
+  "lodging",
 ] as const satisfies readonly TipCategory[];
 
 export type TipGroup = {
